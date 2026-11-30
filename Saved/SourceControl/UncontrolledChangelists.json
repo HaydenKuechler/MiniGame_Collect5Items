@@ -1,0 +1,43 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/LP/EFN5B621X0JYKR0A51HXF7.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/XK/953YHLTT9GZA29SJ2KD5KJ.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/QV/32WHP103CI4MKU4HRJNFW5.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/OF/MAOLVS3W7QMW77TCU8371T.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/P0/TT3J4X9YZVOKXP7UB6GKPZ.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/1H/WWZNJPB3CLEITG7NW9ECLY.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/XQ/3ZBDONMUU7LMWAZJI0R2UP.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/51/804HLABZEP391XOC1AL63R.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/LQ/PLCPKWBJYNOO0K86F2HG6N.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/OR/GWE3PORPJ7WJZQ1VC4EVMI.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/CO/FMHMFFMMPHB5ESBQ5ES5KS.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/3Z/I281UB62ZJNDRQ2WPW5IFL.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/5Z/7UXCT6W59NL3LK9OQJCRSZ.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/3X/FLPZDA6UV7W6983WN0VI94.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/6Z/8BD21BEOPWQWIGTJLMIWOR.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/43/15VUQ7SMFW3CCVZB4F8K7U.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/W9/ZAAGYIUQZ2W6WEO3HPXAX7.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/8I/HFL05AWIVBP8M8UXTV4H5K.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/7A/C0UVMH95QVQO1KMTVK7MSB.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/8U/VKFLMM0CV8ZCC0P3TQGTTM.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/5D/PNE5LSA8V62Y3N1Y9ZHN64.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/2H/QKRZEYH59YHDAX6LRPJEFT.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/PV/SHDD1RH1F01H3MBAYIINP7.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/H6/27JTM7TNUIN8ZP56W8QXQ9.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/44/3Q3QPHN1SUIUMXI92A3PI7.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/WG/JZVS9RXFDQXO74KCHABGW9.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/QF/2DUSQN42F3EVW522E8J28H.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/WP/7TE3QLXI9LWKCXAGJILS1S.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/GC/SI7ZZPSL5G80F0VGY9F64Y.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/B7/Q3O6AB5SZHM4LCJ9E89XZ6.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/YO/FCMOIW7RXZPLIQ3JJ4FPGH.uasset",
+				"C:/Users/casua/Documents/Unreal Projects/FiveCollectable_Mini/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/V2/ETWX7NF60OCRHJAE2T2HBO.uasset"
+			]
+		}
+	]
+}
